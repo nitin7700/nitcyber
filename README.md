@@ -1,5 +1,10 @@
 # nitcyber — Nitin Sharma Portfolio
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-nitcyber.vercel.app-0284c7?style=for-the-badge&logo=vercel&logoColor=white)](https://nitcyber.vercel.app)
+[![Resume PDF](https://img.shields.io/badge/Resume-PDF-059669?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://nitcyber.vercel.app/assets/Nitin_Sharma_Resume.pdf)
+
+> **Live Website:** https://nitcyber.vercel.app
+
 Interactive cybersecurity & software developer portfolio featuring a Three.js 3D WebGL background, dark/light high-contrast themes, live security utilities, and interactive sandboxes.
 
 ## Features
